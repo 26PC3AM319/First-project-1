@@ -1,0 +1,150 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Title <FEFF0064006F00630075006D0065006E0074> /Producer (CodeShack Text to PDF Converter) /CreationDate (D:20261221134551Z) >>
+endobj
+4 0 obj
+<< /Font << /F1 5 0 R >> >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 1769 >>
+stream
+BT
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 773.2 Tm
+(#include <stdlib.h>) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 752.44 Tm
+(int* arrayChange\(int* nums, int numsSize, int** operations,) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 113.4 735.88 Tm
+(int operationsSize, int* operationsColSize,) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 113.4 719.32 Tm
+(int* returnSize\) {) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 698.56 Tm
+(int *pos = malloc\(1000001 * sizeof\(int\)\);) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 682 Tm
+(int i, old, new, index;) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 661.24 Tm
+(// Initialize mapping array) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 644.68 Tm
+(for \(i = 0; i <= 1000000; i++\) {) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 83.38 628.12 Tm
+(pos[i] = -1;) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 611.56 Tm
+(}) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 590.8 Tm
+(// Store each number's index) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 574.24 Tm
+(for \(i = 0; i < numsSize; i++\) {) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 83.38 557.68 Tm
+(pos[nums[i]] = i;) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 541.12 Tm
+(}) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 520.36 Tm
+(// Perform operations) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 503.8 Tm
+(for \(i = 0; i < operationsSize; i++\) {) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 83.38 483.04 Tm
+(old = operations[i][0];) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 83.38 466.48 Tm
+(new = operations[i][1];) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 83.38 445.72 Tm
+(index = pos[old];) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 83.38 424.96 Tm
+(nums[index] = new;) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 83.38 404.2 Tm
+(pos[new] = index;) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 83.38 387.64 Tm
+(pos[old] = -1;) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 371.08 Tm
+(}) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 350.32 Tm
+(free\(pos\);) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 329.56 Tm
+(*returnSize = numsSize;) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 70.04 313 Tm
+(return nums;) Tj
+0 g
+/F1 12 Tf
+1 0 0 1 56.69 296.44 Tm
+(}) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources 4 0 R /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f
+0000000015 00000 n
+0000000064 00000 n
+0000000121 00000 n
+0000000266 00000 n
+0000000309 00000 n
+0000000406 00000 n
+0000002226 00000 n
+trailer
+<< /Size 8 /Root 1 0 R /Info 3 0 R >>
+startxref
+2336
+%%EOF
